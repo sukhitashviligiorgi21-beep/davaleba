@@ -1,0 +1,48 @@
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    background-color: rgb(219, 216, 216);
+}
+.dedadivi{
+    width: 400px;
+    background-color: white;
+    border-radius: 10px;
+    height: 600px;
+    padding: 20px;
+}
+.div1 .text1{
+    width: 300px;
+    height: 25px;
+    border: none;
+}
+.div1 .text2{
+    width: 300px;
+    height: 25px;
+    border: none;
+}
+.div1 .button{
+    width: 300px;
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    height: 30px;
+}
+.div2 .button1{
+    width: 300px;
+    border-radius: 5px;
+     height: 35px;
+} 
+.div2 .button2{
+    width: 300px;
+    border-radius: 5px;
+    height: 35px;
+}
+.div2 .button3{
+    width: 300px;
+    border-radius: 5px;
+     height: 35px;
+}
